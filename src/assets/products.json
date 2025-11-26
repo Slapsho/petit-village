@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Astérix",
+    "description": "Figurine Astérix, le célèbre guerrier gaulois. Petit mais costaud !",
+    "price": 29.99,
+    "image": "https://via.placeholder.com/300x400?text=Asterix"
+  },
+  {
+    "id": 2,
+    "name": "Obélix",
+    "description": "Figurine Obélix et son légendaire menhir. Livraison du menhir non incluse !",
+    "price": 34.99,
+    "image": "https://via.placeholder.com/300x400?text=Obelix"
+  },
+  {
+    "id": 3,
+    "name": "Idéfix",
+    "description": "Le fidèle compagnon d'Obélix. Petit chien, grande personnalité !",
+    "price": 19.99,
+    "image": "https://via.placeholder.com/300x400?text=Idefix"
+  },
+  {
+    "id": 4,
+    "name": "Panoramix",
+    "description": "Le druide et sa potion magique. Attention, effets secondaires possibles !",
+    "price": 32.99,
+    "image": "https://via.placeholder.com/300x400?text=Panoramix"
+  },
+  {
+    "id": 5,
+    "name": "Abraracourcix",
+    "description": "Le chef du village sur son bouclier. Leadership inclus !",
+    "price": 39.99,
+    "image": "https://via.placeholder.com/300x400?text=Abraracourcix"
+  }
+]
